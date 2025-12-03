@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora</title>
+    
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Import Roboto Condensed font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@100;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main calculator container -->
+    <div id="calc">
+        
+        <!-- Display area for operations -->
+        <div id="operations">
+            <div id="previous-operation"></div>
+            <div id="current-operation">0</div>
+        </div>
+
+        <!-- Buttons container for all calculator buttons -->
+        <div id="buttons-container">
+            
+            <!-- Degree conversion toggle -->
+            <div id="degree-conversion">
+                <button id="toggleButton" onclick="toggleText()">Rad</button>
+            </div>
+
+            <!-- Operations container -->
+            <div id="operations-container">
+                
+                <!-- Basic operations -->
+                <div id="basic-operation-container">
+                    <button>+</button>
+                    <button>-</button>
+                    <button>x</button>
+                    <button>÷</button>
+                </div>
+
+                <!-- Complex operations -->
+                <div id="complex-operation-container">
+                    <button>1/X</button>
+                    <button>√X</button>
+                    <button>X²</button>
+                    <button>ⁿ√X</button>
+                    <button>Xⁿ</button>
+                </div>
+
+                <!-- Geometrical operations -->
+                <div id="geometrical-operation-container">
+                    <button>log(x)</button>
+                    <button>sen(x)</button>
+                    <button>cos(x)</button>
+                    <button>tan(x)</button>
+                </div>
+
+                <!-- Financial operations -->
+                <div id="money-operation-container">
+                    <button id="Jus">Juros</button>
+                    <button id="Men">Mensalidade</button>
+                </div>
+            </div>
+
+            <!-- Numbers container -->
+            <div id="numbers-container">
+                <button class="number">7</button>
+                <button class="number">8</button>
+                <button class="number">9</button>
+                <button class="number">4</button>
+                <button class="number">5</button>
+                <button class="number">6</button>
+                <button class="number">1</button>
+                <button class="number">2</button>
+                <button class="number">3</button>
+                <button class="number">.</button>
+                <button class="number">0</button>
+                <button id="equal-btn">=</button>
+            </div>
+
+            <!-- Final operation buttons -->
+            <div id="final-operation-container">
+                <button id="Action">Clear</button>
+                <button id="Action">Del</button>
+            </div>
+        </div>
+    </div>
+            <!-- Histórico de operações -->
+        <div id="history">
+            <h3>Histórico</h3>
+            <ul id="history-list"></ul>
+        </div>
+
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

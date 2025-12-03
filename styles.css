@@ -1,0 +1,235 @@
+body {
+  font-family: 'Roboto Condensed', sans-serif; /* Define a fonte para todo o corpo */
+  font-weight: bold; /* Todo o texto será em negrito */
+  background-image: url("BackGround.png"); /* Define uma imagem de fundo */
+  background-repeat: no-repeat; /* A imagem não se repetirá */
+  background-size: cover; /* A imagem cobrirá todo o fundo */
+  background-position: center; /* A imagem estará centralizada */
+  display: flex; /* Usado para flexbox */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+  height: 100vh; /* Altura total da janela */
+  margin: 0; /* Remove margens padrão */
+}
+
+#cal {
+  padding-top: 200px; /* Espaçamento superior */
+  display: flex;
+  flex-direction: column; /* Os elementos dentro serão dispostos em coluna */
+  align-items: center; /* Centraliza os itens */
+}
+
+#operations {
+  background-color: rgb(117, 174, 250); /* Cor de fundo */
+  border-top-left-radius: 20px; /* Bordas arredondadas no topo */
+  border-top-right-radius: 20px;
+  width: 559px; /* Largura fixa */
+  height: 100px; /* Altura fixa */
+  display: flex;
+  flex-direction: column; /* Organiza os itens verticalmente */
+  align-items: flex-start; /* Alinha os itens à esquerda */
+  justify-content: center; /* Centraliza verticalmente */
+}
+
+#previous-operation {
+  color: white; /* Cor do texto */
+  font-size: 20px; /* Tamanho da fonte */
+  width: 95%; /* Largura quase total */
+  text-align: right; /* Alinha o texto à direita */
+}
+
+#current-operation {
+  display: flex; /* Usado para flexbox */
+  flex-direction: column; /* Organiza os elementos em coluna */
+  font-size: 40px; /* Tamanho maior para a operação atual */
+  color: white; /* Cor do texto */
+  padding-left: 10px; /* Espaçamento à esquerda */
+  text-align: center; /* Centraliza o texto */
+}
+
+#buttons-container {
+  display: flex;
+  border: 5px solid; /* Borda padrão, pode ser personalizada */
+  background-color: rgb(230, 241, 255); /* Cor de fundo */
+  border-top-color: rgba(0, 0, 0, 0); /* Cor da borda superior transparente */
+  border-left-color: rgba(0, 0, 0, 0); /* Cor da borda esquerda transparente */
+  border-bottom-color: rgba(0, 0, 0, 0.5); /* Borda inferior com opacidade */
+  border-right-color: rgba(0, 0, 0, 0.5); /* Borda direita com opacidade */
+  padding: 10px; /* Espaçamento interno */
+  align-items: flex-start; /* Alinha os itens ao topo */
+  border-bottom-left-radius: 20px; /* Bordas arredondadas na parte inferior esquerda */
+  border-bottom-right-radius: 20px; /* Bordas arredondadas na parte inferior direita */
+  width: 530px; /* Largura do contêiner */
+  height: 370px; /* Altura do contêiner */
+}
+
+#operations-container {
+  display: flex;
+  flex-direction: column; /* Organiza os itens em coluna */
+  width: 230px; /* Largura do contêiner */
+  height: 280px; /* Altura do contêiner */
+  background-color: rgb(230, 241, 255); /* Cor de fundo */
+  border-top-color: rgba(0, 0, 0, 0); /* Borda superior transparente */
+  border-left-color: rgba(0, 0, 0, 0); /* Borda esquerda transparente */
+  border-bottom-color: rgba(0, 0, 0, 0.5); /* Borda inferior com opacidade */
+  border-right-color: rgba(0, 0, 0, 0.5); /* Borda direita com opacidade */
+  padding: 10px; /* Espaçamento interno */
+  margin-top: 2px; /* Margem superior */
+}
+
+#basic-operation-container,
+#complex-operation-container,
+#geometrical-operation-container,
+#money-operation-container {
+  display: grid; /* Usando grid para organizar os botões */
+  grid-template-columns: repeat(4, 1fr); /* Quatro colunas de largura igual */
+  gap: 10px; /* Espaçamento entre os botões */
+  margin-bottom: 7px; /* Margem inferior */
+  align-items: center; /* Alinha os itens ao centro */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  font-size: 18px; /* Tamanho da fonte dos botões */
+}
+
+/* Estilo para os botões */
+button {
+  border-radius: 30%; /* Bordas arredondadas */
+  width: 50px; /* Largura dos botões */
+  height: 50px; /* Altura dos botões */
+  font-size: 18px; /* Tamanho da fonte */
+  border-top-color: rgba(0, 0, 0, 0); /* Borda superior transparente */
+  border-left-color: rgba(0, 0, 0, 0); /* Borda esquerda transparente */
+  border-bottom-color: rgba(0, 0, 0, 0.5); /* Borda inferior com opacidade */
+  border-right-color: rgba(0, 0, 0, 0.5); /* Borda direita com opacidade */
+  background-color: rgb(222, 235, 250); /* Cor de fundo padrão dos botões */
+  cursor: pointer; /* Cursor em forma de mão */
+  transition: background-color 0.3s, filter 0.3s; /* Transições suaves para fundo e filtro */
+  display: flex; /* Usado para flexbox */
+  align-items: center; /* Alinha os itens ao centro */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  font-family: 'Roboto Condensed', sans-serif; /* Aplica a fonte a todos os botões */
+  font-weight: bold; /* Define o texto em negrito nos botões */
+}
+
+#basic-operation-container button {
+  background-color: rgb(46, 82, 179); /* Cor de fundo para botões de operações básicas */
+  color: white; /* Cor do texto */
+}
+
+#complex-operation-container button {
+  background-color: rgb(117, 174, 250); /* Cor de fundo para botões de operações complexas */
+  color: white; /* Cor do texto */
+}
+
+#basic-operation-container {
+  margin-bottom: 26px; /* Margem inferior */
+  display: grid; /* Usando grid para organizar os botões */
+}
+
+#geometrical-operation-container {
+  margin-top: 21px; /* Margem superior */
+}
+
+#complex-operation-container {
+  row-gap: 23px; /* Espaçamento entre linhas */
+}
+
+#geometrical-operation-container button {
+  background-color: rgb(117, 174, 250); /* Cor de fundo para botões de operações geométricas */
+  color: white; /* Cor do texto */
+}
+
+#money-operation-container #Jus {
+  background-color: rgb(117, 174, 250); /* Cor de fundo para o botão Jus */
+  color: white; /* Cor do texto */
+  width: 50px; /* Largura do botão */
+  height: 50px; /* Altura do botão */
+  align-items: center; /* Alinha itens ao centro */
+}
+
+#money-operation-container #Men {
+  background-color: rgb(117, 174, 250); /* Cor de fundo para o botão Men */
+  color: white; /* Cor do texto */
+  width: 120px; /* Largura do botão */
+  height: 60px; /* Altura do botão */
+  align-items: center; /* Alinha itens ao centro */
+  border-radius: 12%; /* Bordas levemente arredondadas */
+}
+
+#money-operation-container button {
+  background-color: rgb(117, 174, 250); /* Cor de fundo para botões de operações de dinheiro */
+  color: white; /* Cor do texto */
+}
+
+button:hover {
+  filter: brightness(0.8); /* Escurece um pouco a cor do botão ao passar o mouse */
+  transform: scale(1.2); /* Aumenta o tamanho do botão ao passar o mouse */
+  transition: transform 0.3s; /* Transição suave para o aumento */
+}
+
+/* Container de números */
+#numbers-container {
+  display: grid; /* Usando grid para organizar os números */
+  grid-template-columns: repeat(3, 1fr); /* Três colunas de largura igual */
+  gap: 3px; /* Espaçamento entre os botões */
+  width: 180px; /* Largura do contêiner de números */
+  height: 300px; /* Altura do contêiner de números */
+  background-color: rgb(230, 241, 255); /* Cor de fundo */
+  margin-bottom: 0; /* Remove margem inferior */
+  align-items: center; /* Alinha os itens ao centro */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+}
+
+/* Estilo para números */
+#numbers-container .number {
+  font-size: 20px; /* Tamanho da fonte dos números */
+  width: 50px; /* Largura dos botões de números */
+  height: 50px; /* Altura dos botões de números */
+  border-radius: 30%; /* Bordas arredondadas */
+  display: flex; /* Usado para flexbox */
+  align-items: center; /* Alinha os itens ao centro */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  border-top-color: rgba(0, 0, 0, 0); /* Borda superior transparente */
+  border-left-color: rgba(0, 0, 0, 0); /* Borda esquerda transparente */
+  border-bottom-color: rgba(0, 0, 0, 0.5); /* Borda inferior com opacidade */
+  border-right-color: rgba(0, 0, 0, 0.5); /* Borda direita com opacidade */
+}
+
+#numbers-container #equal-btn {
+  background-color: rgb(253, 117, 117); /* Cor de fundo para o botão de igual */
+}
+
+#final-operation-container {
+  margin-top: 12px; /* Margem superior */
+  display: grid; /* Usando grid para organizar as operações finais */
+  gap: 25px; /* Espaçamento entre os itens */
+}
+
+#Action {
+  background-color: darkorange; /* Cor de fundo para o botão de ação */
+}
+
+#toggleButton {
+  margin-top: 12px; /* Margem superior */
+  display: grid; /* Usando grid para organizar os botões */
+  gap: 25px; /* Espaçamento entre os itens */
+  background-color: darkorange; /* Cor de fundo para o botão de alternância */
+}
+
+#history {
+  background-color: rgb(230, 241, 255);
+  border: 2px solid rgb(117, 174, 250);
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+  margin-top: 20px;
+}
+
+#history-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+#history-list li {
+  padding: 5px 0;
+  font-size: 16px;
+}
